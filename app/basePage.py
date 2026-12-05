@@ -6,6 +6,7 @@ import streamlit as st
 pages = [
     st.Page("homePage.py", title="Home", icon=":material/home:"),
     st.Page("brainBoard.py", title="Brain Board", icon=":material/developer_board:"),
+    st.Page("finances.py", title="Financial portfolio", icon=":material/account_balance:"),
     st.Page("recipeBook.py", title="Recipe Book", icon=":material/kitchen:"),
     st.Page("cvBuilder.py", title="CV Builder", icon=":material/work_history:")
 ]
@@ -56,11 +57,10 @@ if not st.user.is_logged_in:
 # --------------------------------
 
 
-col1, col2 = st.sidebar.columns([1,4])
-with col1:
-    st.image(st.user.picture, width=60)
-with col2:
-    st.subheader(st.user.name)
+col1, col2 = st.sidebar.columns([2,4])
+col1.image(st.user.picture, width = 60)
+col2.subheader(st.user.name)
+
 
 st.sidebar.button(
     "Log out", use_container_width=True,
