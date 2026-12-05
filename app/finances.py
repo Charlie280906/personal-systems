@@ -836,7 +836,13 @@ with credit:
                 c1.write(details['bank'])
                 c2.write(account)
                 c3.write(f"£{details['account-value']:,.2f}")
-                c4.write(f"{details['percent-used']:,.0f}%")
+                credit_limit = float(details.get("credit-limit") or 0)
+                if credit_limit > 0:
+                    pct_used = (float(details.get("account-value") or 0) / credit_limit) * 100
+                else:
+                    pct_used = float(details.get("percent-used") or 0)
+
+                c4.write(f"{pct_used:,.0f}%")
                 if c5.button("View more", key=f"{account}_view_more", icon=":material/arrow_outward:"):
                     st.session_state["selected_account"] = account
                     st.rerun()

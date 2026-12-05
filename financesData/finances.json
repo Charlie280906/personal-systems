@@ -80,12 +80,31 @@
     },
     "portfolio-value-history": {
         "date format": "YYYY-MM-DD",
-        "date": [
-        ],
-        "net-worth": [
-        ]
+        "date": [],
+        "net-worth": []
     },
     "isa-deposit-recent-id": "000-000-001",
     "isa-deposits": {},
-    "accounts": {}
+    "accounts": {
+        "credit card": {
+            "bank": "Tesco Bank",
+            "status": "Open",
+            "date-opened": "2026-12-04",
+            "account-value": 0.0,
+            "credit-limit": 0.0,
+            "notes": "",
+            "date-closed": "2030-12-12",
+            "account-type": "credit"
+        },
+        "foundation": {
+            "bank": "tesco bank",
+            "status": "Open",
+            "date-opened": "2026-12-04",
+            "account-value": 200.0,
+            "credit-limit": 800.0,
+            "notes": "",
+            "date-closed": "2030-12-12",
+            "account-type": "credit"
+        }
+    }
 }
