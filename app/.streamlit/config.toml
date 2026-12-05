@@ -7,3 +7,6 @@ textColor="#0F172A"             # Dark slate text for maximum contrast
 font="sans serif"
 metricValueFontSize = "1.5rem"
 metricValueFontWeight = 500
+
+[server]
+enableStaticServing = true
