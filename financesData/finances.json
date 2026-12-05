@@ -1,0 +1,91 @@
+{
+    "account-type-fields": {
+        "current": [
+            "bank",
+            "account-name",
+            "account-type",
+            "status",
+            "date-opened",
+            "date-closed",
+            "account-value",
+            "notes"
+        ],
+        "savings": [
+            "bank",
+            "account-name",
+            "account-type",
+            "status",
+            "date-opened",
+            "date-closed",
+            "account-value",
+            "interest-rate",
+            "interest-limit",
+            "interest/year",
+            "notes"
+        ],
+        "cash-isa": [
+            "bank",
+            "account-name",
+            "account-type",
+            "status",
+            "date-opened",
+            "date-closed",
+            "account-value",
+            "interest-rate",
+            "interest/year",
+            "notes"
+        ],
+        "investment": [
+            "bank",
+            "account-name",
+            "account-type",
+            "status",
+            "date-opened",
+            "date-closed",
+            "account-value",
+            "account-increase",
+            "amount-invested",
+            "notes"
+        ],
+        "credit": [
+            "bank",
+            "account-name",
+            "account-type",
+            "status",
+            "date-opened",
+            "date-closed",
+            "account-value",
+            "credit-limit",
+            "notes"
+        ],
+        "pension": [
+            "bank",
+            "account-name",
+            "account-type",
+            "status",
+            "date-opened",
+            "date-closed",
+            "account-value",
+            "total-contributed",
+            "notes"
+        ]
+    },
+    "snapshot": {
+        "current-value": 0,
+        "savings-value": 0,
+        "cash-isa-value": 0,
+        "investment-value": 0,
+        "pension-value": 0,
+        "credits-value": 0
+    },
+    "portfolio-value-history": {
+        "date format": "YYYY-MM-DD",
+        "date": [
+        ],
+        "net-worth": [
+        ]
+    },
+    "isa-deposit-recent-id": "000-000-001",
+    "isa-deposits": {},
+    "accounts": {}
+}
